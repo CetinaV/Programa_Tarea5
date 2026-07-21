@@ -16,9 +16,9 @@ def precio_final(nombre, categoria, base, cat_obj, umbral):
         return round(base * 0.85, 2)
      return base
  
-print("=== Menú de lujo ===")
-print("Prod | Cat | Base")
-print("-" * 25)
+print("    Menú de lujo    ")
+print("Producto | Catetgoria | Valor base")
+print("-" * 35)
 
 for item in menu:
     nombre = item[0]
@@ -30,8 +30,8 @@ print("\nIngrese los datos para la promoción")
 cat_obj = input("Categoria: ").strip().title()
 umbral = float(input("Umbral: "))
 
-print("\n=== Precio final con promoción ===")
- print("Prod | Cat | Base | Final")
+print("\n    Precio final con promoción    ")
+ print("Producto | Categoria | Valor base | Valor final")
  print("-" * 35)
  
  for item in menu:
